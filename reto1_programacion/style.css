@@ -1,0 +1,98 @@
+/* VARIABLES */
+:root {
+    --color-primario: #0e4dd4;
+    --color-secundario: #8234db;
+    --color-activo: #27ae60;
+    --color-desactivo: #95a5a6;
+
+    --fuente-titulo: 'Poppins', sans-serif;
+    --fuente-texto: 'Roboto', sans-serif;
+
+    --padding-general: 15px;
+    --margin-general: 20px;
+
+    --borde-radio: 10px;
+}
+
+.datos li {
+  color: rgb(241, 19, 19);
+  transition: 0.3s; /* para que el cambio sea suave */
+}
+
+.datos li:hover {
+  color: rgb(255, 251, 0);
+}
+/* BODY */
+body {
+    font-family: var(--fuente-texto);
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    color: var(--color-primario);
+}
+
+/* HEADER */
+header {
+    border: 6px solid #242c23;
+    background-color: var(--color-primario);
+    text-shadow: 4px 2px 7px rgba(0,0,0,0.6);
+    color: white;
+    text-align: center;
+    padding: var(--padding-general);
+}
+
+/*TITULOS */
+h1, h2 {
+    font-family: var(--fuente-titulo);
+}
+
+/* SECCIONES */
+section {
+    background-color: white;
+    margin: var(--margin-general);
+    padding: var(--padding-general);
+    border-radius: var(--borde-radio);
+
+    /* Box Shadow */
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* LISTAS */
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+/* TABLAS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: var(--color-secundario);
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+/* IMAGEN */
+img {
+    width: 200px;
+    border-radius: 50%;
+
+    /* sombra */
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: var(--padding-general);
+    background-color: var(--color-primario);
+    color: white;
+}
